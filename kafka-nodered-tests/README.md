@@ -296,3 +296,7 @@ release. If a deploy target is added later, a deploy job would sit after `e2e` w
 Known limitations: single partition and a single broker (by design, for a small reproducible setup).
 At-least-once delivery, so a crash between the result write and the commit can duplicate a result.
 A non-JSON HTTP body is rejected by Node-RED's body parser (`400`, HTML) before the flow runs.
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)

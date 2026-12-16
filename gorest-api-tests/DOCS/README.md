@@ -78,3 +78,7 @@ Each run prints a readable report to the console and writes `reports/cucumber-re
 The exit code is 0 only when every scenario passes.
 
 Note: `@cucumber/messages` is pinned to 27.2.0 so the suite runs on Node 18. Newer versions of that package are ESM-only and cannot be loaded there.
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)

@@ -103,3 +103,7 @@ On 2026-11-14 the suite was run with Node 22.23.5, `@playwright/test` 1.65.0, `p
 
 - `npx bddgen --tags "@TC-LOGIN-02"` selected exactly that one scenario (1 passed).
 - Changing the expected message for TC-LOGIN-05 to a wrong value made it fail with `Expected: "WRONG MESSAGE"` / `Received: "Your password is invalid!"`, confirming the assertions catch real differences.
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)
